@@ -19,5 +19,7 @@
     <ItemGroup>
         <PackageReference Include="Aspire.Hosting.Docker" />
         <PackageReference Include="MessagePack" />
+        <PackageReference Include="Microsoft.Extensions.DependencyInjection" />
+        <PackageReference Include="Microsoft.Extensions.Logging.Abstractions" VersionOverride="11.0.1" />
     </ItemGroup>
 </Project>
